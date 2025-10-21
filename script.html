@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fale Conosco - ODS16</title>
+  <link rel="stylesheet" href="script.css">
+</head>
+<body>
+ 
+ 
+    <header class="topo">
+        <img class="imgods" src="imgods.png" alt="Logo ODS 16">
+        <nav class="nav">
+            <h1>Envie seu feedback!</h1>
+          <a href="index.html">Início</a>
+          <a href="https://wa.me/5548996641535">Contato</a>
+        </nav>
+      </header>
+ 
+  <section class="info">
+    <p>
+      <strong>Mensagem Anônima:</strong> Se preferir manter sua identidade em sigilo, basta deixar os campos de CPF e Nome em branco. Sua mensagem será enviada sem qualquer dado pessoal.<br><br>
+      <strong>Mensagem Identificada:</strong> Caso deseje se identificar, preencha os campos de CPF e Nome. Isso nos ajuda a entender melhor o contexto e oferecer um retorno mais personalizado, quando necessário.
+    </p>
+  </section>
+ 
+  <main class="container">
+    <div class="form-card">
+      <textarea id="nome" rows="2" placeholder="Nome (opcional)"></textarea>
+      <textarea id="cpf" rows="2" placeholder="CPF (opcional)"></textarea>
+      <textarea id="caixaTexto" rows="8" placeholder="Digite sua mensagem aqui..."></textarea>
+      <button onclick="enviarMensagem()">Enviar</button>
+       
+    </div>
+  </main>
+ 
+  <footer class="divfundo2">
+    <div class="divmango">
+      Todas as mensagens serão analisadas com responsabilidade e respeito. Este site é um espaço educativo e participativo — seu relato pode ajudar a construir uma sociedade mais justa e transparente.
+    </div>
+  </footer>
+ 
+  <script>
+    function enviarMensagem() {
+      const nome = document.getElementById("nome").value;
+      const cpf = document.getElementById("cpf").value;
+      const texto = document.getElementById("caixaTexto").value;
+ 
+      if (texto.trim() !== "") {
+        alert("✅ Sua mensagem foi enviada com sucesso!");
+        document.getElementById("nome").value = "";
+        document.getElementById("cpf").value = "";
+        document.getElementById("caixaTexto").value = "";
+      } else {
+        alert("⚠️ Por favor, digite uma mensagem antes de enviar.");
+      }
+    }
+  </script>
+ 
+ 
+ <div vw class="enabled">
+    <div vw-access-button class="active">
+     </div>
+     <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper">
+     </div>
+      </div>
+       </div>
+        <script src="https://vlibras.gov.br/app/vlibras-plugin.js">
+      </script>
+       <script> new window.VLibras.Widget ('https://vlibras.gov.br/app'); </script>
+</body>
+</html>
+ 
+ 
+ 
+ 
